@@ -10,11 +10,6 @@ repo_url = "https://github.com/Bens-Jammin/Bens-Jammin.github.io"
 repo_name = "Bens-Jammin/Bens-Jammin.github.io"
 # edit_uri = "edit/main/docs/"
 
-# nav = [
-#   { "Get started" = "index.md" },
-#   { "Markdown in 5min" = "markdown.md" },
-# ]
-
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
@@ -28,6 +23,8 @@ variant = "modern"
 # favicon = "images/favicon.png"
 language = "en"
 features = [
+  "navigation.tabs",
+  "navigation.tabs.sticky",
   "announce.dismiss",
   # "content.action.edit",
   # "content.action.view",
@@ -85,6 +82,10 @@ toggle.name = "Switch to system preference"
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
 link = "https://github.com/Bens-Jammin"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/spotify"
+link = "https://open.spotify.com/user/cavvbfxskzdjfvdz398tg252b?si=d93ae6924a8f4ac0"
 
 [[project.extra.social]]
 icon = "fontawesome/brands/linkedin"
