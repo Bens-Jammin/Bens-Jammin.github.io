@@ -1,10 +1,10 @@
 [project]
 site_url = "https://bens-jammin.github.io/"
-site_name = "Documentation"
+site_name = ""
 # site_description = "Your project description"
-# site_author = "Your name"
+site_author = "Ben Miller"
 
-# copyright = "Copyright &copy; 2026 Your name"
+# copyright = "Copyright &copy; 2026 Ben Miller"
 
 # repo_url = "https://github.com/user/repo"
 # repo_name = "user/repo"
@@ -43,7 +43,7 @@ features = [
   "navigation.path",
   # "navigation.prune",
   "navigation.sections",
-  # "navigation.tabs",
+  "navigation.tabs",
   # "navigation.tabs.sticky",
   "navigation.top",
   "navigation.tracking",
